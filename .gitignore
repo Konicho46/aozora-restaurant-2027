@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+
+# Raw design source zips / duplicates (app uses public/images/)
+figma refrence/
+figma refrence.zip
+image assets/
+image assets.zip
