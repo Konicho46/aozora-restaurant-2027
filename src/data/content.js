@@ -141,6 +141,7 @@ export const RESTAURANTS = {
       "With over two decades dedicated to open-flame sumibiyaki and seasonal kaiseki, Chef Kakashi Sarutobi unites classical Japanese restraint with vibrant Southeast Asian hospitality.",
     chefCopyJp:
       "20年以上にわたり炭火焼と懐石に打ち込んだ料理長・カカシ サルトビが、日本の伝統美と洗練されたおもてなしを融合させます。",
+    videoSrc: "/images/video-omakase-marie.webm",
     videoTitleEn: "MARIE AOZORA VIDEO",
     videoTitleJp: "マリー青空 映像",
     videoCaptionEn: "Step inside our 14-seat hinoki counter in Jakarta.",
@@ -166,7 +167,7 @@ export const RESTAURANTS = {
     country: "Indonesia",
     cityDisplay: "Surabaya, Indonesia",
     kanjiLocation: "店舗・スラバヤ",
-    heroImage: "/images/chef-carlota-plating.jpg",
+    heroImage: "/images/hero-carlota-surabaya.jpg",
     storyTitleEn: ["CARLOTA AOZORA,", "CRAFTED IN SURABAYA"],
     storyTitleJp: ["カルロタ青空", "スラバヤの炭火空間"],
     storyLeadEn:
@@ -175,11 +176,12 @@ export const RESTAURANTS = {
       "スラバヤ西部の静かな空間で、備長炭の香りと四季の懐石をご堪能いただけます。",
     chefName: "RENJI TAKAHASHI",
     chefKana: "レンジ タカハシ",
-    chefImage: "/images/chef-masayoshi-takeshi.jpg",
+    chefImage: "/images/chef-renji-takahashi.jpg",
     chefCopyEn:
       "Chef Renji Takahashi honed his craft across Osaka and Kyoto before leading Surabaya’s most intimate omakase counter, balancing smoky binchotan notes with delicate dashi clarity.",
     chefCopyJp:
       "大阪と京都で研鑽を積んだ料理長・レンジ タカハシが、備長炭の芳香と澄み渡る出汁の調和を追求します。",
+    videoSrc: "/images/video-omakase-carlota.webm",
     videoTitleEn: "CARLOTA AOZORA VIDEO",
     videoTitleJp: "カルロタ青空 映像",
     videoCaptionEn: "Discover our tranquil open-fire counter in Surabaya.",
@@ -205,7 +207,7 @@ export const RESTAURANTS = {
     country: "Japan",
     cityDisplay: "Tokyo, Japan",
     kanjiLocation: "店舗・東京",
-    heroImage: "/images/hero-aozora-counter.jpg",
+    heroImage: "/images/hero-pilar-tokyo.jpg",
     storyTitleEn: ["PILAR AOZORA,", "FLAGSHIP IN TOKYO"],
     storyTitleJp: ["ピラール青空", "東京・本店"],
     storyLeadEn:
@@ -214,11 +216,12 @@ export const RESTAURANTS = {
       "南青山の静かな灯りの下に佇む東京本店。希少な日本酒と松阪牛A5の真髄をお届けします。",
     chefName: "HARUTO WATANABE",
     chefKana: "ハルト ワタナベ",
-    chefImage: "/images/chef-kakashi-sarutobi.jpg",
+    chefImage: "/images/chef-haruto-watanabe.jpg",
     chefCopyEn:
       "Born in Mie Prefecture, Chef Haruto Watanabe maintains lifelong relationships with the ranching families of Matsusaka, honoring every cut with quiet reverence and razor-sharp precision.",
     chefCopyJp:
       "三重県出身の料理長・ハルト ワタナベが、松阪の生産者との絆を大切に、一皿一皿に敬意を込めて仕上げます。",
+    videoSrc: "/images/video-omakase-pilar.webm",
     videoTitleEn: "PILAR AOZORA VIDEO",
     videoTitleJp: "ピラール青空 映像",
     videoCaptionEn: "Experience our original flagship sanctuary in Tokyo.",
@@ -306,7 +309,7 @@ export const FINEST_ITEMS = [
     label: "Ito Ranch",
     eyebrow: "日本の至宝 · PROVENANCE",
     title: "Ito Ranch — Mie Prefecture",
-    image: "/images/history-matsusaka-plaque.jpg",
+    image: "/images/finest-ito-ranch.jpg",
     text: "Established in 1953, Ito Ranch raises only the rarest virgin female Tajima-lineage cattle for up to 42 months. Aozora partners directly with the ranch to serve authentic Matsusaka Beef across Jakarta, Surabaya, and Tokyo.",
   },
   {
@@ -314,7 +317,7 @@ export const FINEST_ITEMS = [
     label: "Matsusaka Beef",
     eyebrow: "日本の至宝 · A5 WAGYU",
     title: "Matsusaka Beef",
-    image: "/images/chef-carlota-plating.jpg",
+    image: "/images/finest-matsusaka-beef.jpg",
     text: "Revered as the pinnacle of marbling and umami, Matsusaka Beef melts gently at room temperature. At Aozora, each cut is rested and seared exclusively over high-density Kishu binchotan charcoal.",
   },
   {
@@ -322,7 +325,7 @@ export const FINEST_ITEMS = [
     label: "Kobe Beef",
     eyebrow: "日本の至宝 · HERITAGE BEEF",
     title: "Kobe Beef",
-    image: "/images/finest-kobe-salmon-stack.jpg",
+    image: "/images/finest-kobe-beef.jpg",
     text: "Sourced exclusively from certified Tajima breeders in Hyogo Prefecture, our Kobe cuts offer a velvety sweetness balanced with fresh grated Hon-Wasabi from Shizuoka and aged tamari.",
   },
   {
@@ -330,7 +333,7 @@ export const FINEST_ITEMS = [
     label: "Crown Melon",
     eyebrow: "日本の至宝 · FRUIT ARTISTRY",
     title: "Shizuoka Crown Melon",
-    image: "/images/finest-crown-melon-rolls.jpg",
+    image: "/images/finest-crown-melon.jpg",
     text: "Grown one single fruit per vine under careful glasshouse sunlight, the Crown Melon delivers crystalline sweetness and a delicate floral perfume — the timeless final note to our kaiseki progression.",
   },
 ];

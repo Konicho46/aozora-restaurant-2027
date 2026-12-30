@@ -120,15 +120,27 @@ export default function Modal({ modal, currency, t, onClose, onSelectRestaurantR
               <div>
                 <span className="modal-eyebrow jp-accent">{modal.eyebrow || "おまかせ · FILM"}</span>
                 <h3 className="modal-title">{modal.title || "The Omakase Ritual"}</h3>
-                <img
-                  src="/images/video-omakase-counter.jpg"
-                  alt="Aozora Counter Film Preview"
-                  className="modal-hero-img"
-                />
+                {modal.videoSrc ? (
+                  <video
+                    src={modal.videoSrc}
+                    poster="/images/video-omakase-counter.jpg"
+                    controls
+                    autoPlay
+                    loop
+                    playsInline
+                    className="modal-hero-img"
+                    style={{ background: "#141210" }}
+                  />
+                ) : (
+                  <img
+                    src="/images/video-omakase-counter.jpg"
+                    alt="Aozora Counter Film Preview"
+                    className="modal-hero-img"
+                  />
+                )}
                 <p className="modal-text">
-                  A short atmospheric film showcasing our hinoki wood counter, Kishu binchotan fire
-                  preparation, and seasonal course plating. Replace this preview image with your
-                  embedded Vimeo or YouTube video URL when publishing live.
+                  {modal.caption ||
+                    "An atmospheric glimpse into our hinoki wood counter, Kishu binchotan fire preparation, and seasonal course plating."}
                 </p>
               </div>
             )}

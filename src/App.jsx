@@ -349,13 +349,19 @@ export default function App() {
                   type: "video",
                   eyebrow: "おまかせ · FILM",
                   title: "The Omakase Ritual",
+                  videoSrc: "/images/video-omakase-marie.webm",
+                  caption: t.home.videoCaption,
                 })
               }
               aria-label="Play Aozora Omakase film preview"
             >
-              <img
-                src="/images/video-omakase-counter.jpg"
-                alt="Aozora omakase dining counter"
+              <video
+                src="/images/video-omakase-marie.webm"
+                poster="/images/video-omakase-counter.jpg"
+                autoPlay
+                muted
+                loop
+                playsInline
                 className="video-thumb"
               />
               <span className="video-overlay" />
@@ -450,6 +456,8 @@ export default function App() {
                     type: "video",
                     eyebrow: `映像 · ${rest.city}`,
                     title: `Inside ${rest.name}`,
+                    videoSrc: rest.videoSrc,
+                    caption: videoCaption,
                   })
                 }
               >
@@ -513,13 +521,19 @@ export default function App() {
                   type: "video",
                   eyebrow: `映像 · ${rest.city}`,
                   title: `Inside ${rest.name}`,
+                  videoSrc: rest.videoSrc,
+                  caption: videoCaption,
                 })
               }
               aria-label={`Play ${rest.name} film preview`}
             >
-              <img
-                src="/images/video-omakase-counter.jpg"
-                alt={`${rest.name} omakase counter`}
+              <video
+                src={rest.videoSrc}
+                poster="/images/video-omakase-counter.jpg"
+                autoPlay
+                muted
+                loop
+                playsInline
                 className="video-thumb"
               />
               <span className="video-overlay" />
