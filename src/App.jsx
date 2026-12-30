@@ -1,11 +1,11 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Play } from "lucide-react";
 import Header from "./components/Header";
 import Sidebar from "./components/Sidebar";
 import SlideIndicators from "./components/SlideIndicators";
 import Modal from "./components/Modal";
 import ReservationWidget from "./components/ReservationWidget";
+import InlineVideoPlayer from "./components/InlineVideoPlayer";
 import {
   formatPrice,
   I18N,
@@ -340,35 +340,13 @@ export default function App() {
                 {t.home.videoTitle}
               </motion.h2>
             </div>
-            <motion.button
-              type="button"
-              className="video-card"
-              {...fadeUp(0.3)}
-              onClick={() =>
-                setModal({
-                  type: "video",
-                  eyebrow: "おまかせ · FILM",
-                  title: "The Omakase Ritual",
-                  videoSrc: "/images/video-omakase-marie.webm",
-                  caption: t.home.videoCaption,
-                })
-              }
-              aria-label="Play Aozora Omakase film preview"
-            >
-              <video
+            <motion.div {...fadeUp(0.3)} style={{ width: "100%", display: "flex", justifyContent: "center" }}>
+              <InlineVideoPlayer
                 src="/images/video-omakase-marie.webm"
                 poster="/images/video-omakase-counter.jpg"
-                autoPlay
-                muted
-                loop
-                playsInline
-                className="video-thumb"
+                label="Aozora Omakase Video"
               />
-              <span className="video-overlay" />
-              <span className="play-btn" aria-hidden="true">
-                <Play size={26} fill="currentColor" strokeWidth={1} />
-              </span>
-            </motion.button>
+            </motion.div>
             <motion.p className="section-caption" {...fadeUp(0.4)}>
               {t.home.videoCaption}
             </motion.p>
@@ -451,15 +429,7 @@ export default function App() {
                 type="button"
                 className="dark-pill-btn"
                 {...fadeUp(0.36)}
-                onClick={() =>
-                  setModal({
-                    type: "video",
-                    eyebrow: `映像 · ${rest.city}`,
-                    title: `Inside ${rest.name}`,
-                    videoSrc: rest.videoSrc,
-                    caption: videoCaption,
-                  })
-                }
+                onClick={() => goToSlide(3)}
               >
                 {t.restaurant.watchStory}
               </motion.button>
@@ -512,35 +482,13 @@ export default function App() {
                 {videoTitle}
               </motion.h2>
             </div>
-            <motion.button
-              type="button"
-              className="video-card"
-              {...fadeUp(0.3)}
-              onClick={() =>
-                setModal({
-                  type: "video",
-                  eyebrow: `映像 · ${rest.city}`,
-                  title: `Inside ${rest.name}`,
-                  videoSrc: rest.videoSrc,
-                  caption: videoCaption,
-                })
-              }
-              aria-label={`Play ${rest.name} film preview`}
-            >
-              <video
+            <motion.div {...fadeUp(0.3)} style={{ width: "100%", display: "flex", justifyContent: "center" }}>
+              <InlineVideoPlayer
                 src={rest.videoSrc}
                 poster="/images/video-omakase-counter.jpg"
-                autoPlay
-                muted
-                loop
-                playsInline
-                className="video-thumb"
+                label={`${rest.name} Video`}
               />
-              <span className="video-overlay" />
-              <span className="play-btn" aria-hidden="true">
-                <Play size={26} fill="currentColor" strokeWidth={1} />
-              </span>
-            </motion.button>
+            </motion.div>
             <motion.p className="section-caption" {...fadeUp(0.4)}>
               {videoCaption}
             </motion.p>

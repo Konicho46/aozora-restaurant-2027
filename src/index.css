@@ -775,6 +775,17 @@ img {
   transition: transform 1.1s var(--ease-luxury);
 }
 
+.video-play-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
 .video-overlay {
   position: absolute;
   inset: 0;
